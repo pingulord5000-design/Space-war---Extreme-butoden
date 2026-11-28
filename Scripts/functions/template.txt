@@ -1,0 +1,5 @@
+@echo off
+cls
+::code
+pause
+exit /b
