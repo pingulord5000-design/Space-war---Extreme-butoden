@@ -21,7 +21,9 @@ set selection=
 IF /i "%INPUT%"=="New game" (
     set "action=new_game"
     call "%~dp0Functions\confirm.bat"
-    IF /i "%selection%"=="True" goto start_game
+    call "%~dp0main.bat"
+
+    GOTO first_page
 )
 IF /i "%INPUT%"=="Exit" (
     set "action=exit"
@@ -37,4 +39,4 @@ GOTO first_page
 
 :start_game
 call "%~dp0main.bat"
-GOTO first_page
+
