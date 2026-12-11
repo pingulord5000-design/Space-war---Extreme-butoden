@@ -1,5 +1,12 @@
 @echo off
 cls
-set choices=explore, inspect
-pause
+setlocal
+set "ACTIONS=explore inspect"
+
+
+set /a number=%RANDOM% %% 2 + 1
+
+
+for %%A in (%ACTIONS%) do echo - %%A
+endlocal
 exit /b
